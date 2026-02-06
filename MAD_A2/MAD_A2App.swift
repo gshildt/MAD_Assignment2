@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct MAD_A2App: App {
+struct NotesApp: App {
+    @StateObject private var viewModel = NotesViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: viewModel)
         }
     }
 }
