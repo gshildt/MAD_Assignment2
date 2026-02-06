@@ -1,0 +1,17 @@
+//
+//  MAD_A2App.swift
+//  MAD_A2
+//
+//  Created by Greg Shildt on 2/6/26.
+//
+
+import SwiftUI
+
+@main
+struct MAD_A2App: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
