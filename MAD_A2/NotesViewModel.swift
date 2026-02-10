@@ -1,4 +1,6 @@
 import Foundation
+internal import Combine
+internal import SwiftUI
 
 class NotesViewModel: ObservableObject {
     @Published var notes: [Note] = [] {

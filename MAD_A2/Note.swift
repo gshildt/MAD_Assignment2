@@ -1,6 +1,6 @@
 import Foundation
 
-struct Note: Identifiable, Codable, Equatable {
+struct Note: Identifiable, Codable, Equatable, Hashable {
     let id: UUID
     var title: String
     var content: String

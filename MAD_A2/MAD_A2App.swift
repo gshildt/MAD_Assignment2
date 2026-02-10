@@ -5,7 +5,7 @@
 //  Created by Greg Shildt on 2/6/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 
 @main
 struct NotesApp: App {
