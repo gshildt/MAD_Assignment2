@@ -32,6 +32,11 @@ struct NoteDetailView: View {
                         .foregroundColor(.white)
                         .cornerRadius(10)
                 }
+                .shadow(color: .gray.opacity(0.3), radius: 3, x: 0, y: 2)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 10)
+                        .stroke(Color.gray.opacity(0.5), lineWidth: 1)
+                )
             } else {
                 Text("Note not found")
             }

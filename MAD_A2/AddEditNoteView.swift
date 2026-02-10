@@ -21,6 +21,11 @@ struct AddEditNoteView: View {
                         .frame(minHeight: 150)
                 }
             }
+            .shadow(color: .gray.opacity(0.3), radius: 3, x: 0, y: 2)
+            .overlay(
+                RoundedRectangle(cornerRadius: 8)
+                    .stroke(Color.gray.opacity(0.5), lineWidth: 1)
+            )
             .navigationTitle(noteToEdit == nil ? "Add Note" : "Edit Note")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
